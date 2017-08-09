@@ -2,7 +2,7 @@
 
 ### Where to find?
 
-    - Development/paparazzi
+    - Development/paparazzi_SBE
 
 ### Before starting groundstation
 
